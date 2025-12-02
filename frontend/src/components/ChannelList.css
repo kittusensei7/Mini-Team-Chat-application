@@ -1,0 +1,95 @@
+.channel-list-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.channel-list-header {
+    padding: var(--space-lg);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.channel-list-header h3 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+    letter-spacing: 0.5px;
+}
+
+.btn-create {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: var(--space-xs);
+    border-radius: var(--radius-sm);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all var(--transition-fast);
+}
+
+.btn-create:hover {
+    background: var(--bg-elevated);
+    color: var(--accent-primary);
+}
+
+.channel-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--space-sm);
+}
+
+.channel-item {
+    padding: var(--space-sm) var(--space-md);
+    margin-bottom: 2px;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+    transition: all var(--transition-fast);
+    color: var(--text-secondary);
+}
+
+.channel-item:hover {
+    background: var(--bg-elevated);
+    color: var(--text-primary);
+}
+
+.channel-item.active {
+    background: var(--accent-gradient);
+    color: white;
+    box-shadow: var(--shadow-md);
+}
+
+.channel-hash {
+    font-weight: 700;
+    opacity: 0.7;
+}
+
+.channel-item-name {
+    font-weight: 500;
+    font-size: 0.875rem;
+}
+
+.channel-empty {
+    padding: var(--space-lg);
+    text-align: center;
+    color: var(--text-muted);
+}
+
+.channel-empty p {
+    margin-bottom: var(--space-md);
+    font-size: 0.875rem;
+}
+
+.btn-sm {
+    padding: 0.5rem 1rem;
+    font-size: 0.75rem;
+}
